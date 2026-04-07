@@ -1,6 +1,6 @@
-@llmNPC_backend_HostAddress = http://localhost:5191
+@llmNPC_backend_HostAddress = http://localhost:5000
 
-GET {{llmNPC_backend_HostAddress}}/weatherforecast/
+GET {{llmNPC_backend_HostAddress}}/api/v1/dialogues/
 Accept: application/json
 
 ###
